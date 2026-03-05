@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I CAPI Pizza</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin:0; padding:0; background-color: #fff0f2; color: #3e1a12; }
+        header { background-color: #800020; color: #f0c808; padding: 20px; text-align: center; }
+        header img { height: 80px; }
+        .hero { position: relative; text-align: center; }
+        .hero img { width: 100%; max-height: 400px; object-fit: cover; }
+        .hero h1 { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 3em; color: #f0c808; background-color: rgba(128,0,32,0.5); padding: 10px; border-radius: 10px; }
+        .menu { padding: 20px; text-align: center; }
+        .menu h2 { color: #800020; }
+        .menu-item { margin: 15px 0; font-size: 1.2em; }
+        .contact { background-color: #f0c808; color: #3e1a12; padding: 20px; text-align: center; }
+        .contact a { display: inline-block; margin: 10px; padding: 10px 20px; background-color: #800020; color: #f0c808; text-decoration: none; border-radius: 5px; }
+        footer { background-color: #3e1a12; color: #f0c808; padding: 10px; text-align: center; }
+    </style>
+</head>
+<body><header>
+    <img src="logo.png" alt="I CAPI Logo">
+    <h1>I CAPI Pizza</h1>
+</header><section class="hero">
+    <img src="pizza_cart.jpg" alt="I CAPI Pizza Cart">
+    <h1>Authentic Italian Wood Fired Pizza</h1>
+</section><section class="menu">
+    <h2>منيو البيتزا</h2>
+    <div class="menu-item">مارغريتا - 60 جنيه</div>
+    <div class="menu-item">بيبروني - 70 جنيه</div>
+    <div class="menu-item">خضار مشوية - 65 جنيه</div>
+</section><section class="contact">
+    <h2>تواصل معنا</h2>
+    <a href="https://wa.me/0123456789">اطلب على WhatsApp</a>
+    <div id="map" style="width:100%;height:300px;margin-top:20px;background:#ccc;">خريطة الموقع هنا</div>
+</section><footer>
+    © 2026 I CAPI Pizza. جميع الحقوق محفوظة.
+</footer></body>
+</html>
